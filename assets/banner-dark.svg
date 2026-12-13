@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Wyh-4 — Big Data student, open-source learner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f81f7"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2f81f7" stop-opacity="0.09"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#e6edf3" fill-opacity="0.15"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="dotmask">
+      <rect x="0" y="0" width="1000" height="280" fill="url(#fade)"/>
+    </mask>
+  </defs>
+
+  <rect width="1000" height="280" rx="16" fill="url(#bg)"/>
+  <g mask="url(#dotmask)">
+    <rect x="0" y="0" width="1000" height="280" fill="url(#dots)"/>
+  </g>
+  <rect x="0" y="0" width="1000" height="280" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="999" height="279" rx="15.5" fill="none" stroke="#30363d"/>
+  <rect x="0" y="0" width="6" height="280" rx="3" fill="url(#accent)"/>
+
+  <text x="56" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="15" letter-spacing="2.5" fill="#8b949e">GITHUB.COM/WYH-4</text>
+
+  <text x="54" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+        font-size="56" font-weight="700" fill="#e6edf3" letter-spacing="-1">Wyh-4</text>
+
+  <text x="56" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+        font-size="21" fill="#c9d1d9">Big Data student · Open source learner · Local-first AI</text>
+
+  <text x="56" y="221" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', system-ui, sans-serif"
+        font-size="17" fill="#8b949e">在开源社区学习 · 希望参与开源项目维护 · 欢迎交流</text>
+
+  <g transform="translate(820 101) scale(1.25)">
+    <path d="M0 56 L28 34 L56 42 L84 18 L112 6" fill="none" stroke="url(#line)" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="56" r="2.6" fill="#2f81f7" fill-opacity="0.6"/>
+    <circle cx="28" cy="34" r="2.6" fill="#2f81f7" fill-opacity="0.7"/>
+    <circle cx="56" cy="42" r="2.6" fill="#3167b8" fill-opacity="0.8"/>
+    <circle cx="84" cy="18" r="2.6" fill="#3fb950" fill-opacity="0.85"/>
+    <circle cx="112" cy="6" r="3" fill="#3fb950"/>
+  </g>
+</svg>
