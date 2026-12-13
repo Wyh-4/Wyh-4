@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" alt="Wyh-4 — 大数据专业学生 / Big Data student" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wyh-4/Wyh-4/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/Wyh-4/Wyh-4/main/assets/banner-light.svg" alt="Wyh-4 — 大数据专业学生 / Big Data student" width="100%">
 </picture>
 
 ## 你好，我是 Wyh-4
